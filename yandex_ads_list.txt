@@ -6,5 +6,3 @@
 0.0.0.0 matchid.adfox.yandex.ru
 0.0.0.0 matchid-production.adfox.yandex.ru
 0.0.0.0 mc.yandex.ru
-0.0.0.0 yastatic.net
-0.0.0.0 yastatic-net.ru
